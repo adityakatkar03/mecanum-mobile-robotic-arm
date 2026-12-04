@@ -7,7 +7,7 @@ Development of a 3D-printed robotic arm mounted on a mecanum-wheeled Robot.
 **Project Status:** Prototype  
 **Domain:** Mobile Robotics | Robotic Manipulation | 3D Printing | Embedded Systems
 
-**Institutional Project Development Grant – Diploma Final-Year Project:**
+**Institutional Project Development Grant of 15,500/-**
 Received exclusive financial assistance from the polytechnic institute in recognition of the project work. Awarded specifically to our project group.
 
 
